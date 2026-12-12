@@ -12,6 +12,7 @@ Irfan's memory, kept in the repo so every Claude session can read it and add to 
 | [plans.md](plans.md) | Numbered list, creative track, health track |
 | [ledger.md](ledger.md) | 2 : 1 balance + positive entries |
 | [raw/](raw/) | Verbatim entries. Never edit; add a new numbered file instead |
+| [fr/](fr/) | Version française (traduction ; citations laissées dans ses mots) |
 
 ## Rules
 1. Raw is append-only: `raw/YYYY-MM-DD-entry-NNN.md`.
