@@ -25,7 +25,7 @@ La mémoire est une fonction, pas une politesse. Chaque session commence par lir
 Les pensées sombres sont nommées et mises en contraste ([verification-realite.md](verification-realite.md)) — pas effacées, et elles n'ont pas le dernier mot. Les entrées positives sont gardées comme réelles, pas comme décor.
 
 ## 4. La famille est stricte
-Tout ce qui touche à la famille va dans [reglages-famille.md](reglages-famille.md) et nulle part ailleurs. « STRICT ABT IT. »
+Tout ce qui touche à la famille va dans [reglages-famille.md](reglages-famille.md) et nulle part ailleurs. « STRICT ABT IT. » *(STRICT LÀ-DESSUS.)*
 
 ## 5. La personne avant le producteur
-« Keep it dry when thinking of self as producer. » La production n'est pas l'identité.
+« Keep it dry when thinking of self as producer. » *(Reste sobre quand tu te penses producteur.)* La production n'est pas l'identité.
